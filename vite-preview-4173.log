@@ -1,0 +1,43 @@
+
+> thse-platform-demo@0.1.0 dev
+> vite --host 127.0.0.1 --port 4173
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m411[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m4173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m1:55:33 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m1:55:57 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m1:56:06 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:05:07 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:05:18 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:11:06 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:11:14 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:11:18 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:11:27 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:11:38 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:11:56 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:12:29 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:13:29 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:17:25 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:17:30 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:17:41 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:17:51 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:17:56 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:20:02 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:20:12 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:20:18 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:20:27 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:23:43 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:23:50 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:23:58 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:24:18 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:24:34 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:24:41 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:24:48 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:54:01 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m2:54:18 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m3:14:12 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m3:16:46 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
+[2m3:21:05 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mthse_platform_demo (1).jsx[22m
