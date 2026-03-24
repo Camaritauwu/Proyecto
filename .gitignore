@@ -1,0 +1,9 @@
+node_modules
+dist
+.codex
+tmp_base_datos.xlsx
+tmp_base_datos_unzipped
+tmp_base_datos_zip.zip
+vite-preview*.log
+vite-preview*.err
+~$*.xlsx
